@@ -1,0 +1,1 @@
+Put lulu_mall_sales_original.csv in this folder.
